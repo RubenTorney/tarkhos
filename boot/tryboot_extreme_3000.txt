@@ -1,0 +1,23 @@
+# TarkhOS v0 — EXTREME 3.00 GHz + core=1000 MHz (Active Cooler + Smart OC v2)
+# Placed in /boot/firmware/tryboot.txt by `sudo tarkh-boot turbo3000`.
+# Stock /boot/firmware/config.txt and cmdline.txt remain 100% untouched!
+kernel=kernel_tarkh.img
+initramfs initramfs_tarkh followkernel
+cmdline=cmdline_tarkh.txt
+auto_initramfs=0
+arm_64bit=1
+arm_boost=1
+disable_overscan=1
+disable_fw_kms_setup=1
+arm_freq=3000
+gpu_freq=1000
+over_voltage_delta=45000
+dtparam=fan_temp0=40000,fan_temp0_hyst=5000,fan_temp0_speed=120
+dtparam=fan_temp1=48000,fan_temp1_hyst=5000,fan_temp1_speed=175
+dtparam=fan_temp2=56000,fan_temp2_hyst=5000,fan_temp2_speed=225
+dtparam=fan_temp3=64000,fan_temp3_hyst=5000,fan_temp3_speed=255
+dtparam=pciex1
+dtparam=pciex1_gen=2
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
+dtparam=audio=off

@@ -1,0 +1,24 @@
+[Unit]
+Description=TarkhOS Classic AI Console on tty1
+After=tarkhos-tune.service network-online.target
+Conflicts=getty@tty1.service
+
+[Service]
+Type=idle
+# User=pi (set your local user if non-root)
+Group=admin
+Environment=TERM=xterm-256color
+Environment=HOME=/root
+WorkingDirectory=/root
+StandardInput=tty
+StandardOutput=tty
+StandardError=tty
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+ExecStart=/usr/local/bin/tarkhos-console
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=tarkhos.target

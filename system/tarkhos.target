@@ -1,0 +1,6 @@
+[Unit]
+Description=TarkhOS Minimal Inference Appliance Target
+Requires=basic.target
+After=basic.target
+Wants=dbus.service NetworkManager.service NetworkManager-wait-online.service ssh.service tailscaled.service systemd-user-sessions.service systemd-logind.service systemd-timesyncd.service getty@tty1.service serial-getty@ttyAMA10.service tarkhos-tune.service
+AllowIsolate=yes

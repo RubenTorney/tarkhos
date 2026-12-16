@@ -1,0 +1,14 @@
+[Unit]
+Description=TarkhOS Zero-Reboot Adaptive Turbo Thermal Governor
+After=tarkhos-tune.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/tarkhos-thermd
+Restart=always
+RestartSec=1
+CPUAffinity=0
+OOMScoreAdjust=-500
+
+[Install]
+WantedBy=tarkhos.target

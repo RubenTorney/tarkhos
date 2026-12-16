@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 580" width="1240" height="580">
+  <defs>
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E4E4E7" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1240" height="580" rx="18" fill="#F7F8FA"/>
+  <rect width="1240" height="580" rx="18" fill="url(#grid24)"/>
+  <rect x="0.75" y="0.75" width="1238.5" height="578.5" rx="17.5" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <rect x="32" y="24" width="558" height="28" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="48" cy="38" r="4.2" fill="#2D6A4F"/>
+  <text x="60" y="42" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">tarkhos v0 · isolated ablation · pure os vs eeprom + fabric + smart oc</text>
+  <text x="1208" y="42" fill="#71717A" font-size="12" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Ruben Torney · rubentorney.com</text>
+
+  <text x="32" y="88" fill="#111111" font-size="27" font-weight="800" letter-spacing="-0.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Where Every +1% Comes From — Stock RPi OS to TarkhOS v0</text>
+  <text x="32" y="112" fill="#52525B" font-size="13.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Strict apples-to-apples on identical quanta_core v2.2 binary &amp; Tarkh v2.1 quants (100% SHA-256 bit-exact parity).</text>
+
+  <rect x="32" y="134" width="660" height="386" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="54" y="164" fill="#111111" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">DECODE SPEED PROGRESSION (TOK/S · 100% BIT-EXACT)</text>
+  <text x="54" y="184" fill="#52525B" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Light = Stock RPi OS (2.40G) · Mid = TarkhOS Pure OS (2.40G, 0 OC) · Black = TarkhOS Full</text>
+  <text x="54" y="226" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Qwen4-35B Code-Edit</text>
+  <rect x="222" y="208" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="208" width="217" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="220" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="220" width="252" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="232" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="232" width="304" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="232" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">32.32</text>
+  <rect x="616" y="217" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="230.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+40.3%</text>
+  <text x="54" y="276" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Qwen4-35B Spec-Code</text>
+  <rect x="222" y="258" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="258" width="140" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="270" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="270" width="166" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="282" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="282" width="186" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="282" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">19.76</text>
+  <rect x="616" y="267" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="280.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+32.4%</text>
+  <text x="54" y="326" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Qwen4-35B B=1 Exact</text>
+  <rect x="222" y="308" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="308" width="62" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="320" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="320" width="68" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="332" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="332" width="86" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="332" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">9.20</text>
+  <rect x="616" y="317" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="330.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+38.3%</text>
+  <text x="54" y="376" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MiniCPM5-15B JSON</text>
+  <rect x="222" y="358" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="358" width="146" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="370" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="370" width="163" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="382" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="382" width="177" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="382" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">18.83</text>
+  <rect x="616" y="367" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="380.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+21.1%</text>
+  <text x="54" y="426" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MiniCPM5-15B Code</text>
+  <rect x="222" y="408" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="408" width="139" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="420" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="420" width="156" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="432" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="432" width="167" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="432" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">17.75</text>
+  <rect x="616" y="417" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="430.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+19.7%</text>
+  <text x="54" y="476" fill="#111111" font-size="11.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MiniCPM5-15B Edit</text>
+  <rect x="222" y="458" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="458" width="129" height="9" rx="3" fill="#D4D4D8"/>
+  <rect x="222" y="470" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="470" width="146" height="9" rx="3" fill="#71717A"/>
+  <rect x="222" y="482" width="330" height="9" rx="3" fill="#F4F4F5"/>
+  <rect x="222" y="482" width="159" height="9" rx="3" fill="#111111"/>
+  <text x="606" y="482" fill="#111111" font-size="12" font-weight="800" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">16.90</text>
+  <rect x="616" y="467" width="58" height="20" rx="5" fill="#2D6A4F"/>
+  <text x="645" y="480.5" fill="#FFFFFF" font-size="10.2" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+22.7%</text>
+  <rect x="712" y="134" width="496" height="386" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="734" y="164" fill="#111111" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">OS OVERHEAD ELIMINATION &amp; RAM BANDWIDTH</text>
+  <text x="734" y="196" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">LPDDR4X Read 1T</text>
+  <text x="898" y="196" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">13.80 GB/s</text>
+  <text x="1000" y="196" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">16.49 GB/s</text>
+  <rect x="1116" y="183" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="196" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+19.5%</text>
+  <line x1="732" y1="220" x2="1188" y2="220" stroke="#F4F4F5"/>
+  <text x="734" y="236" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">LPDDR4X Read 3T</text>
+  <text x="898" y="236" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">12.35 GB/s</text>
+  <text x="1000" y="236" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">13.78 GB/s</text>
+  <rect x="1116" y="223" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="236" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+11.6%</text>
+  <line x1="732" y1="260" x2="1188" y2="260" stroke="#F4F4F5"/>
+  <text x="734" y="276" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Free RAM at Boot</text>
+  <text x="898" y="276" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">11.20 GiB</text>
+  <text x="1000" y="276" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">15.68 GiB</text>
+  <rect x="1116" y="263" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="276" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">+4.48 GiB</text>
+  <line x1="732" y1="300" x2="1188" y2="300" stroke="#F4F4F5"/>
+  <text x="734" y="316" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Swap Used</text>
+  <text x="898" y="316" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2,048 MiB</text>
+  <text x="1000" y="316" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.0 MiB</text>
+  <rect x="1116" y="303" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="316" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0 swap</text>
+  <line x1="732" y1="340" x2="1188" y2="340" stroke="#F4F4F5"/>
+  <text x="734" y="356" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Systemd Services</text>
+  <text x="898" y="356" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">60+ units</text>
+  <text x="1000" y="356" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">11 units</text>
+  <rect x="1116" y="343" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="356" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-82%</text>
+  <line x1="732" y1="380" x2="1188" y2="380" stroke="#F4F4F5"/>
+  <text x="734" y="396" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Kernel Tasks</text>
+  <text x="898" y="396" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1,111</text>
+  <text x="1000" y="396" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">150</text>
+  <rect x="1116" y="383" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="396" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-86.5%</text>
+  <line x1="732" y1="420" x2="1188" y2="420" stroke="#F4F4F5"/>
+  <text x="734" y="436" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Context Switches</text>
+  <text x="898" y="436" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">5,650 csw</text>
+  <text x="1000" y="436" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">486 csw</text>
+  <rect x="1116" y="423" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="436" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">-91.4%</text>
+  <line x1="732" y1="460" x2="1188" y2="460" stroke="#F4F4F5"/>
+  <text x="734" y="476" fill="#52525B" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Major Page Faults</text>
+  <text x="898" y="476" fill="#A1A1AA" font-size="11" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">9,052</text>
+  <text x="1000" y="476" fill="#111111" font-size="11.8" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0</text>
+  <rect x="1116" y="463" width="74" height="19" rx="5" fill="#2D6A4F"/>
+  <text x="1153" y="476" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0 majflt</text>
+  <line x1="32" y1="538" x2="1208" y2="538" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="620" y="563" fill="#52525B" font-size="11.5" font-weight="500" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Custom 6.18.68-tarkhos+ (PREEMPT_NONE · NO_HZ_FULL=1-3 · 16K pages · numa=fake=8) + EEPROM 2026-05-26</text>
+</svg>

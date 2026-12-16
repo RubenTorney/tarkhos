@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+MODE_FILE="/run/tarkhos/thermal_mode"
+STAT_FILE="/run/tarkhos/thermal_status.json"
+mkdir -p /run/tarkhos
+case "${1:-status}" in
+  smart|adaptive|auto|quiet|max)
+    M="$1"
+    [ "$M" = "adaptive" ] || [ "$M" = "auto" ] && M="smart"
+    echo "$M" | sudo tee "$MODE_FILE" >/dev/null
+    sleep 0.25
+    cat "$STAT_FILE" 2>/dev/null || echo "mode=$M"
+    ;;
+  status)
+    cat "$STAT_FILE" 2>/dev/null || echo "tarkhos-thermd not running"
+    echo "LIVE: $(vcgencmd measure_temp) | $(vcgencmd measure_clock arm) | $(vcgencmd measure_clock core) | $(vcgencmd pmic_read_adc | awk "/VDD_CORE_V|VDD_CORE_A/{printf \"%s \", \$2}") | $(vcgencmd get_throttled)"
+    ;;
+  *)
+    echo "Usage: tarkh-thermal [smart|quiet|max|status]"
+    exit 1
+    ;;
+esac

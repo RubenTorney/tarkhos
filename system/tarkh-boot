@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+set -euo pipefail
+FAN_CURVE=$(cat << "EOF"
+dtparam=fan_temp0=40000,fan_temp0_hyst=5000,fan_temp0_speed=120
+dtparam=fan_temp1=48000,fan_temp1_hyst=5000,fan_temp1_speed=175
+dtparam=fan_temp2=56000,fan_temp2_hyst=5000,fan_temp2_speed=225
+dtparam=fan_temp3=64000,fan_temp3_hyst=5000,fan_temp3_speed=255
+EOF
+)
+write_tryboot() {
+  local oc_block="$1"
+  sudo tee /boot/firmware/tryboot.txt >/dev/null << TRYEOF
+# TarkhOS Multiboot Entry (Raspberry Pi 5 native hardware one-shot tryboot)
+# Stock config.txt and cmdline.txt remain 100% untouched.
+kernel=kernel_tarkh.img
+initramfs initramfs_tarkh followkernel
+cmdline=cmdline_tarkh.txt
+auto_initramfs=0
+arm_64bit=1
+arm_boost=1
+disable_overscan=1
+disable_fw_kms_setup=1
+${oc_block}
+${FAN_CURVE}
+dtparam=pciex1
+dtparam=pciex1_gen=2
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
+dtparam=audio=off
+TRYEOF
+}
+case "${1:-turbo}" in
+  tarkhos|tarkh|silent|stock-clock)
+    write_tryboot ""
+    echo "Rebooting into TarkhOS 2.40 GHz Silent (Pi 5 hardware one-shot tryboot)..."
+    exec sudo systemctl reboot --reboot-argument="0 tryboot"
+    ;;
+  turbo|oc|2800)
+    write_tryboot "$(printf "arm_freq=2800\ngpu_freq=1000\nover_voltage_delta=40000\n")"
+    echo "Rebooting into TarkhOS TURBO 2.80 GHz + core=1000 MHz (Active Cooler, one-shot tryboot)..."
+    exec sudo systemctl reboot --reboot-argument="0 tryboot"
+    ;;
+  turbo3000|extreme|3000)
+    write_tryboot "$(printf "arm_freq=3000\ngpu_freq=1000\nover_voltage_delta=45000\n")"
+    echo "Rebooting into TarkhOS EXTREME 3.00 GHz + core=1000 MHz (Active Cooler, one-shot tryboot)..."
+    exec sudo systemctl reboot --reboot-argument="0 tryboot"
+    ;;
+  stock|rpi|normal)
+    echo "Rebooting back into Stock Raspberry Pi OS..."
+    exec sudo systemctl reboot
+    ;;
+  *)
+    echo "Usage: tarkh-boot [tarkhos|turbo|turbo3000|stock]"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+if [ -f /run/tarkhos-active ]; then
+  echo "MODE:       TarkhOS Minimal Inference Appliance"
+else
+  echo "MODE:       Stock Raspberry Pi OS"
+fi
+echo "KERNEL:     $(uname -r)"
+echo "PAGESIZE:   $(getconf PAGESIZE) B"
+echo "THP:        $(cat /sys/kernel/mm/transparent_hugepage/enabled 2>/dev/null || echo ABSENT)"
+echo "NOHZ_FULL:  $(cat /sys/devices/system/cpu/nohz_full 2>/dev/null || echo ABSENT)"
+echo "SERVICES:   $(systemctl list-units --type=service --state=running --no-legend | wc -l) running"
+echo "TEMP/CLOCK: $(vcgencmd measure_temp) | $(vcgencmd measure_clock arm)"
+free -h

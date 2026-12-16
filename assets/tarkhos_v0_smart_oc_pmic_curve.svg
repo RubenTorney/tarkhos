@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <pattern id="grid24" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E4E4E7" stroke-width="0.8" opacity="0.65"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1240" height="560" rx="18" fill="#F7F8FA"/>
+  <rect width="1240" height="560" rx="18" fill="url(#grid24)"/>
+  <rect x="0.75" y="0.75" width="1238.5" height="558.5" rx="17.5" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <rect x="32" y="24" width="587" height="28" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="48" cy="38" r="4.2" fill="#2D6A4F"/>
+  <text x="60" y="42" fill="#18181B" font-size="11.5" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">tarkhos-thermd v2 · zero-reboot smart oc · bcm2712d0 pmic characterization</text>
+  <text x="1208" y="42" fill="#71717A" font-size="12" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Ruben Torney · rubentorney.com</text>
+
+  <text x="32" y="88" fill="#111111" font-size="27" font-weight="800" letter-spacing="-0.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Zero-Reboot Smart OC v2 — BCM2712D0 V/f/core Physics &amp; PD Loop</text>
+  <text x="32" y="112" fill="#52525B" font-size="13.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Measured live via vcgencmd pmic_read_adc: core_freq = arm_freq / 3, 2900 MHz voltage plateau skipped, 1500 MHz @ 0.751V idle cool.</text>
+
+  <rect x="32" y="134" width="650" height="366" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="54" y="162" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">MEASURED BCM2712D0 PMIC CURVE (ARM MHz -> CORE MHz · VOLT · IDLE W)</text>
+  <text x="54" y="200" fill="#111111" font-size="11.2" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1500M /  500M</text>
+  <rect x="182" y="188" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="188" width="77" height="15" rx="4" fill="#2D6A4F"/>
+  <text x="404" y="200" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.751V · 0.40W</text>
+  <text x="664" y="200" fill="#2D6A4F" font-size="10.2" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">IDLE_COOL (-60% W)</text>
+  <text x="54" y="233" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2000M /  666M</text>
+  <rect x="182" y="221" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="221" width="120" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="233" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.882V · 0.62W</text>
+  <text x="664" y="233" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">quiet floor</text>
+  <text x="54" y="266" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2200M /  733M</text>
+  <rect x="182" y="254" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="254" width="132" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="266" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.907V · 0.68W</text>
+  <text x="664" y="266" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">emergency</text>
+  <text x="54" y="299" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2400M /  800M</text>
+  <rect x="182" y="287" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="287" width="147" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="299" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.937V · 0.76W</text>
+  <text x="664" y="299" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">smart floor</text>
+  <text x="54" y="332" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2600M /  866M</text>
+  <rect x="182" y="320" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="320" width="167" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="332" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.962V · 0.86W</text>
+  <text x="664" y="332" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">cruise</text>
+  <text x="54" y="365" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2700M /  900M</text>
+  <rect x="182" y="353" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="353" width="174" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="365" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.977V · 0.90W</text>
+  <text x="664" y="365" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">core ≈ stock</text>
+  <text x="54" y="398" fill="#111111" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2800M /  933M</text>
+  <rect x="182" y="386" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="386" width="186" height="15" rx="4" fill="#52525B"/>
+  <text x="404" y="398" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">0.993V · 0.96W</text>
+  <text x="664" y="398" fill="#71717A" font-size="10.2" font-weight="500" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">cruise hi</text>
+  <text x="54" y="431" fill="#A1A1AA" font-size="11.2" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">2900M /  966M</text>
+  <rect x="182" y="419" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="419" width="194" height="15" rx="4" fill="#D4D4D8"/>
+  <text x="404" y="431" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1.003V · 1.00W</text>
+  <text x="664" y="431" fill="#71717A" font-size="10.2" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">SKIPPED (1.003V!)</text>
+  <text x="54" y="464" fill="#111111" font-size="11.2" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">3000M / 1000M</text>
+  <rect x="182" y="452" width="210" height="15" rx="4" fill="#F4F4F5"/>
+  <rect x="182" y="452" width="196" height="15" rx="4" fill="#111111"/>
+  <text x="404" y="464" fill="#18181B" font-size="11" font-weight="600" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1.003V · 1.01W</text>
+  <text x="664" y="464" fill="#111111" font-size="10.2" font-weight="700" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">TURBO_BURST</text>
+  <rect x="702" y="134" width="506" height="366" rx="14" fill="#FFFFFF" stroke="#E4E4E7" filter="url(#cardShadow)"/>
+  <text x="724" y="162" fill="#111111" font-size="12" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">20 Hz CLOSED-LOOP STATE MACHINE (CPU 0 · 1.5 MiB RSS)</text>
+  <rect x="722" y="182" width="466" height="74" rx="10" fill="#F7F8FA" stroke="#E4E4E7"/>
+  <rect x="722" y="182" width="6" height="74" rx="3" fill="#2D6A4F"/>
+  <text x="738" y="204" fill="#111111" font-size="11.8" font-weight="800" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PHASE 1 · IDLE_COOL</text>
+  <text x="738" y="223" fill="#2D6A4F" font-size="11" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">1500 MHz @ 0.751V (-60% idle W)</text>
+  <text x="738" y="241" fill="#52525B" font-size="10.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Triggers after 1.5s low util on CPUs 1-3 -&gt; cools heatsink fast toward ~50°C.</text>
+  <rect x="722" y="268" width="466" height="74" rx="10" fill="#F7F8FA" stroke="#E4E4E7"/>
+  <rect x="722" y="268" width="6" height="74" rx="3" fill="#111111"/>
+  <text x="738" y="290" fill="#111111" font-size="11.8" font-weight="800" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PHASE 2 · TURBO_BURST</text>
+  <text x="738" y="309" fill="#111111" font-size="11" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">3000 MHz / core 1000 MHz (&lt; 50 ms snap)</text>
+  <text x="738" y="327" fill="#52525B" font-size="10.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Instant wake on prompt arrival -&gt; full 16.49 GB/s RAM &amp; 32-34.6 t/s bursts up to 74.7°C.</text>
+  <rect x="722" y="354" width="466" height="74" rx="10" fill="#F7F8FA" stroke="#E4E4E7"/>
+  <rect x="722" y="354" width="6" height="74" rx="3" fill="#3F3F46"/>
+  <text x="738" y="376" fill="#111111" font-size="11.8" font-weight="800" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PHASE 3 · SMART_CRUISE</text>
+  <text x="738" y="395" fill="#3F3F46" font-size="11" font-weight="700" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">PD Loop: T_pred = T_ema + 1.2 * dT/dt</text>
+  <text x="738" y="413" fill="#52525B" font-size="10.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif">Steps [3000-&gt;2800-&gt;2700-&gt;2600-&gt;2500-&gt;2400] targeting &lt;= 79°C (0 firmware throttle!).</text>
+  <rect x="722" y="446" width="466" height="38" rx="8" fill="#111114"/>
+  <text x="955" y="469" fill="#FAFAFA" font-size="11" font-weight="600" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Live CLI (0 reboot): tarkh-thermal [smart | quiet | max | status]</text>
+  <line x1="32" y1="518" x2="1208" y2="518" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="620" y="543" fill="#52525B" font-size="11.5" font-weight="500" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace">Zero reboot · &lt; 1 ms sysfs DVFS scaling_max_freq · 0.00% jitter on tickless inference CPUs 1-3</text>
+</svg>

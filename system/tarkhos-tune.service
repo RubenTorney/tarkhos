@@ -1,0 +1,11 @@
+[Unit]
+Description=TarkhOS Inference Hardware & Kernel Tuner
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/tarkhos-tune.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=tarkhos.target
