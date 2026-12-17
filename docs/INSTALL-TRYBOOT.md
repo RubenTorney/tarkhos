@@ -39,13 +39,13 @@ g++ -std=c++20 -O3 -march=armv8.2-a+dotprod+fp16 -flto=4 \
 
 # Download Qwen4-35B-A3B (7.96 GiB Tier M-NEON + DFlash-2 B=8 v2.5 drafter)
 pip3 install --break-system-packages -q huggingface_hub
-huggingface-cli download RTorney/Qwen4-35B-A3B-Tarkh-v2 \
+huggingface-cli download RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2 \
   --local-dir ~/models/tarkh_v21_qwen4_m_neon
 ```
 
 You can also download compact/high-precision companions:
-- [`RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2`](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2) (`3.66 GiB` S / `5.65 GiB` L)
-- [`RTorney/Inkling-2-Mini-Tarkh-v2`](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-v2) (`5.79 GiB` S / `9.36 GiB` L)
+- [`RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2`](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2) (`3.66 GiB` S / `5.65 GiB` L)
+- [`RTorney/Inkling-2-Mini-Tarkh-Mobile-v2`](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-Mobile-v2) (`5.79 GiB` S / `9.36 GiB` L)
 
 ---
 

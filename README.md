@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/RubenTorney/tarkh"><img src="https://img.shields.io/badge/Inference_Engine-Tarkh_v2.2-111111?style=for-the-badge&logo=github&logoColor=white" alt="Tarkh v2.2" /></a>
-  <a href="https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2"><img src="https://img.shields.io/badge/Quants-Qwen4--35B_Tarkh_v2-18181B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Qwen4-35B Quants" /></a>
+  <a href="https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2"><img src="https://img.shields.io/badge/Quants-Qwen4--35B_Tarkh_Mobile_v2-18181B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Qwen4-35B Quants" /></a>
   <a href="https://github.com/RubenTorney/kurhah-v2"><img src="https://img.shields.io/badge/Multi--GPU-Kurhah_v2-27272A?style=for-the-badge" alt="Kurhah v2" /></a>
   <a href="#benchmarks--quality-05k-to-256k"><img src="https://img.shields.io/badge/Qwen4--35B_Pi_5-32.3_tok/s_(34.6_pk)-2D6A4F?style=for-the-badge" alt="32.3 tok/s" /></a>
 </p>
@@ -37,10 +37,10 @@ TarkhOS v0 runs the official [**`RubenTorney/tarkh`**](https://github.com/RubenT
 
 | Model Family (`0%` Pruned, Exact Full Vocab) | Recommended Pi 5 Quant | Active Size | Hugging Face Repository | Quality vs BF16 (`4-Bench Avg` / `GSM8K` / `HumanEval` / `Tool-Call`) |
 |---|---|---:|---|---|
-| **`Qwen4-35B-A3B`** *(Coding Agent Flagship)* | `Tarkh v2.1-M` (`M-NEON`) + `DFlash-2 B=8 v2.5` | **`7.96 GiB`** | [**`RTorney/Qwen4-35B-A3B-Tarkh-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2) | **`94.8%` BF16** (`70.31%` avg · `72.5%` GSM8K · `61.6%` HumanEval · **`16/16 = 100%` Tool-Call!**) |
-| **`Qwen4-35B-A3B`** *(High-Precision 16 GB)* | `Tarkh v2.1-L` (`TVQ3 + TVQ2.5`) | **`11.33 GiB`** | [**`RTorney/Qwen4-35B-A3B-Tarkh-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2) | **`98.0%` BF16** (`72.67%` avg · `83.0%` GSM8K · `72.6%` HumanEval · **`16/16 = 100%` Tool-Call!**) |
-| **`MiniCPM5-15B-A2.5B`** *(Ultra-Fast Compact)* | `Tarkh v2.1-S` / `v2.1-L` + `EAGLE-3 Tree` | **`3.66 / 5.65 GiB`** | [**`RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2`**](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2) | **`91.1%` / `96.8%` BF16** (`66.60%` avg, beats `IQ2_M` `+0.7 pp`) |
-| **`Inkling-2-Mini`** *(26B 3-Loop MoE)* | `Tarkh v2.1-S` / `v2.1-L` + `DFlash-2` | **`5.79 / 9.36 GiB`** | [**`RTorney/Inkling-2-Mini-Tarkh-v2`**](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-v2) | **`93.0%` / `98.8%` BF16** (`74.02%` avg, beats `UD-IQ2_XXS` `+1.0 pp`) |
+| **`Qwen4-35B-A3B`** *(Coding Agent Flagship)* | `Tarkh v2.1-M` (`M-NEON`) + `DFlash-2 B=8 v2.5` | **`7.96 GiB`** | [**`RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2) | **`94.8%` BF16** (`70.31%` avg · `72.5%` GSM8K · `61.6%` HumanEval · **`16/16 = 100%` Tool-Call!**) |
+| **`Qwen4-35B-A3B`** *(High-Precision 16 GB)* | `Tarkh v2.1-L` (`TVQ3 + TVQ2.5`) | **`11.33 GiB`** | [**`RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2) | **`98.0%` BF16** (`72.67%` avg · `83.0%` GSM8K · `72.6%` HumanEval · **`16/16 = 100%` Tool-Call!**) |
+| **`MiniCPM5-15B-A2.5B`** *(Ultra-Fast Compact)* | `Tarkh v2.1-S` / `v2.1-L` + `EAGLE-3 Tree` | **`3.66 / 5.65 GiB`** | [**`RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2) | **`91.1%` / `96.8%` BF16** (`66.60%` avg, beats `IQ2_M` `+0.7 pp`) |
+| **`Inkling-2-Mini`** *(26B 3-Loop MoE)* | `Tarkh v2.1-S` / `v2.1-L` + `DFlash-2` | **`5.79 / 9.36 GiB`** | [**`RTorney/Inkling-2-Mini-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-Mobile-v2) | **`93.0%` / `98.8%` BF16** (`74.02%` avg, beats `UD-IQ2_XXS` `+1.0 pp`) |
 
 ---
 
