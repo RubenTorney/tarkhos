@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/RubenTorney/tarkh"><img src="https://img.shields.io/badge/Moteur_IA-Tarkh_v2.2-111111?style=for-the-badge&logo=github&logoColor=white" alt="Tarkh v2.2" /></a>
-  <a href="https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2"><img src="https://img.shields.io/badge/Quants-Qwen4--35B_Tarkh_v2-18181B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Quants Qwen4-35B" /></a>
+  <a href="https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2"><img src="https://img.shields.io/badge/Quants-Qwen4--35B_Tarkh_Mobile_v2-18181B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Quants Qwen4-35B" /></a>
   <a href="https://github.com/RubenTorney/kurhah-v2"><img src="https://img.shields.io/badge/Multi--GPU-Kurhah_v2-27272A?style=for-the-badge" alt="Kurhah v2" /></a>
   <a href="#benchmarks--qualité-05k-à-256k"><img src="https://img.shields.io/badge/Qwen4--35B_Pi_5-32.3_tok/s_(34.6_pic)-2D6A4F?style=for-the-badge" alt="32.3 tok/s" /></a>
 </p>
@@ -38,9 +38,9 @@ Un Raspberry Pi OS classique démarre 60+ services en arrière-plan, un bureau g
 
 - **Moteur d'inférence** : [**`RubenTorney/tarkh`**](https://github.com/RubenTorney/tarkh) (`quanta_core v2.2`, décodage spéculatif lossless `DFlash-2` / `EAGLE-3` / `SAM`, `MFlashKV-Edge v2` jusqu'à `256K` contexte)
 - **Quants `Tarkh v2` (`0%` pruning, vocabulaire complet exact)** :
-  - [**`RTorney/Qwen4-35B-A3B-Tarkh-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2) — `v2.1-M` (`7.96 GiB`, `94.8%` BF16, **`16/16 = 100%` Tool-Calling**) & `v2.1-L` (`11.33 GiB`, `98.0%` BF16, `83.0%` GSM8K, `72.6%` HumanEval)
-  - [**`RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2`**](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-v2) — `v2.1-S` (`3.66 GiB`) & `v2.1-L` (`5.65 GiB`, `96.8%` BF16)
-  - [**`RTorney/Inkling-2-Mini-Tarkh-v2`**](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-v2) — `v2.1-S` (`5.79 GiB`) & `v2.1-L` (`9.36 GiB`, `98.8%` BF16)
+  - [**`RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2) — `v2.1-M` (`7.96 GiB`, `94.8%` BF16, **`16/16 = 100%` Tool-Calling**) & `v2.1-L` (`11.33 GiB`, `98.0%` BF16, `83.0%` GSM8K, `72.6%` HumanEval)
+  - [**`RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/MiniCPM5-15B-A2.5B-Tarkh-Mobile-v2) — `v2.1-S` (`3.66 GiB`) & `v2.1-L` (`5.65 GiB`, `96.8%` BF16)
+  - [**`RTorney/Inkling-2-Mini-Tarkh-Mobile-v2`**](https://huggingface.co/RTorney/Inkling-2-Mini-Tarkh-Mobile-v2) — `v2.1-S` (`5.79 GiB`) & `v2.1-L` (`9.36 GiB`, `98.8%` BF16)
 
 ---
 
