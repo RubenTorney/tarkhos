@@ -271,13 +271,13 @@ def main() -> None:
             cmd = [
                 "taskset", "-c", "1,2,3",
                 BIN, "--model", MODEL, "--ple-file", PLE,
-                "-t", "4", "-c", str(ctx_sz), "--kv-k8v4",
+                "-t", "4", "-c", str(ctx_sz), "--kv-k4v4", "--kv-binkv-adaptive",
                 "--dflash2", PACK, "--moe-spec-budget", "0",
                 "--lookup-max-t", "32", "--temp", "0", "-n", "96",
                 "--repeats", "1", "--prompt-file", pfile,
             ]
             if use_mflash:
-                cmd += ["--kv-binkv-q4", "--kv-mflash"]
+                cmd += ["--kv-mflash"]
             if seed_pos > 0:
                 cmd += ["--bench-kv-pos", str(seed_pos)]
 
