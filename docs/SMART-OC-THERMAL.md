@@ -23,7 +23,7 @@ By probing every hardware DVFS step (`1500..3000 MHz`, 16 steps in `100 MHz` inc
 | `2900 MHz` | `2900` | `966` | **`1.003V`** | `0.99A` | `1.00W` | **SKIPPED (`1.003V` identical to `3000 MHz`!)** |
 | **`3000 MHz`** | `3000` | **`1000`** | **`1.003V`** | `1.01A` | `1.01W` | **`TURBO_BURST` (`16.49 GB/s` RAM!)** |
 
-### Why Static `3.00 GHz` Fails on Long Workloads — and Why Naive Step-Down Fails Too
+### Why Static `3.00 GHz` Fails on Long Workloads: and Why Naive Step-Down Fails Too
 - **Static `3.00 GHz` (`performance`)**: Keeps `VDD_CORE_V = 1.003V` even while idle (`63.7 °C` pre-heated!) and climbs to **`85.1 °C`** under continuous `32K–256K` inference, hitting Broadcom's brutal hardware throttle cliff (**`3000 → 1500 MHz`**, cutting `core` to `500 MHz`!).
 - **Naive Adaptive v1** (static ladder starting at `66.5 °C`): Dropped prematurely to `2200 MHz`, which dragged `core_freq` down to `733 MHz` (`-27%` RAM bandwidth) and sacrificed `-13%` to `-19.5%` speed unnecessarily.
 
@@ -55,9 +55,10 @@ tarkh-thermal max      # Max burst: 3.00G pinned (no idle drop) + 79.6°C anti-c
 tarkh-thermal status   # Live JSON + PMIC V/A + ARM/core clocks + throttle register
 ```
 
-### Real-Time RAM, CPU & Thermal Monitoring
+### Real-Time RAM, CPU & Thermal Monitoring (`TarkhOS v0.2` + `Tarkh v2.4.3`)
+- **Zero-Conflict Engine Coordination (`PowerGovernor` Mode 8)**: Starting in `Tarkh v2.4.3`, `quanta_core` automatically detects `/run/tarkhos/thermal_status.json` (plus fresh `mtime <= 10 s`) and yields active DVFS regulation to `tarkhos-thermd`, raising its own user-space backstop to `79.3 C` (`sleep=0.0ms`, `shed=0` on normal runs) so the engine never double-throttles against `Smart OC v2` while still protecting extreme multi-minute `4.6K` prefill runs from Broadcom's `80.0 C` soft-throttle threshold.
 - **JSON Telemetry (`/run/tarkhos/thermal_status.json`, refreshed every `250 ms` + on every state transition)**:
   ```json
   {"mode":"smart","state":"TURBO_BURST","temp_c":58.7,"peak_temp_c":79.0,"t_pred_c":59.1,"dT_dt":0.12,"util_123":98,"cap_mhz":3000,"core_mhz":1000,"avg_active_mhz":2658,"burst_top_pct":25.0,"steps_down":84,"idle_cools":19}
   ```
-- **Continuous Benchmark Monitor (`bench/bench_qwen4_6tier.py`)**: Samples `VmRSS`, `VmHWM`, `MemAvailable`, `SwapUsed`, `temp_c`, `arm_mhz`, `fan_state`, and `majflt` every `350 ms` across all 6 context tiers (`0.5K → 256K`), proving flat RAM (`8.38 → 8.64 GiB`, `>= 12.10 GiB` free, `0.0 MiB` swap) and zero hardware throttling.
+- **Continuous Benchmark Monitor (`bench/bench_qwen4_6tier.py`)**: Samples `VmRSS`, `VmHWM`, `MemAvailable`, `SwapUsed`, `temp_c`, `arm_mhz`, `fan_state`, and `majflt` every `350 ms` across all 6 context tiers (`0.5K -> 256K`), proving flat RAM (`8.36 -> 8.62 GiB`, `>= 12.14 GiB` free, `0.0 MiB` swap), **`-7.7%` to `-22.2%` lower KV RAM** (`50.6 -> 241.0 MiB` via native `K4V4 + Adaptive BinKV-Q4`), and **`throttled=0x0`** on 12/12 runs.

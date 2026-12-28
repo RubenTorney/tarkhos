@@ -26,15 +26,15 @@ vcgencmd version
 
 ---
 
-## 2. Install `Tarkh v2.2` (`quanta_core`) & Download Quants
+## 2. Install `Tarkh v2.4.3` (`quanta_core`) & Download Quants
 
-TarkhOS accelerates [**`RubenTorney/tarkh`**](https://github.com/RubenTorney/tarkh) (`quanta_core v2.2`) and Ruben Torney's quantized MoE models from Hugging Face:
+TarkhOS v0.2 accelerates [**`RubenTorney/tarkh`**](https://github.com/RubenTorney/tarkh) (`quanta_core v2.4.3`, featuring ARM64 4D-VQ 0-ULP kernels, native `K4V4 + Adaptive BinKV-Q4 + MFlashKV-Edge v3.2 Elastic`, and automatic `tarkhos-thermd` detection in `PowerGovernor`) and Ruben Torney's quantized MoE models from Hugging Face:
 
 ```bash
-# Build quanta_core v2.2 natively on Raspberry Pi 5 (ARMv8.2-A + SDOT + FP16)
+# Build quanta_core v2.4.3 natively on Raspberry Pi 5 (Cortex-A76 DOTPROD + FP16)
 git clone https://github.com/RubenTorney/tarkh.git ~/tarkh
 cd ~/tarkh
-g++ -std=c++20 -O3 -march=armv8.2-a+dotprod+fp16 -flto=4 \
+g++ -std=c++20 -O3 -mcpu=cortex-a76 -fno-math-errno -fno-trapping-math -flto=4 \
     -Iquanta_core quanta_core/main.cpp -o ~/.local/bin/quanta_core -lpthread -ldl
 
 # Download Qwen4-35B-A3B (7.96 GiB Tier M-NEON + DFlash-2 B=8 v2.5 drafter)
@@ -49,20 +49,25 @@ You can also download compact/high-precision companions:
 
 ---
 
-## 3. Install TarkhOS v0 (100% Non-Destructive)
+## 3. Install TarkhOS v0.2 (100% Non-Destructive)
+
+For beginners, run the **interactive guided setup wizard** (auto-checks Pi 5 8 GB vs 16 GB RAM, Active Cooler, EEPROM date, fetches prebuilt `quanta_core` with native compile fallback, and lets you pick a starter model in 1 step):
 
 ```bash
 git clone https://github.com/RubenTorney/tarkhos.git ~/tarkhos
 cd ~/tarkhos
-bash install.sh
+bash setup/tarkh-setup.sh        # Add --lang fr for French, or --check-only for hardware audit only
 ```
 
+*(Prefer the raw non-interactive installer? Run `bash install.sh` directly.)*
+
 What `install.sh` installs (without touching `/boot/firmware/config.txt`, `cmdline.txt`, or `kernel_2712.img`):
-- `/usr/local/sbin/tarkhos-thermd` — Zero-reboot `Smart OC v2` closed-loop C daemon (`1.5 MiB` RSS)
-- `/usr/local/bin/tarkhos-console` (aliased `tarkh-console` & `tarkh`) — Classic Swiss-Monochrome AI Console
+- `/usr/local/sbin/tarkhos-thermd`: Zero-reboot `Smart OC v2` closed-loop C daemon (`1.5 MiB` RSS)
+- `/usr/local/bin/tarkhos-console` (aliased `tarkh-console` & `tarkh`): Classic Swiss-Monochrome AI Console with 6 languages (`en, fr, es, de, zh, ja`), **`[H]` Beginner Checklist & FAQ**, scannable terminal QR codes (`tarkhos_qr.py`), automatic `K4V4 + Adaptive BinKV-Q4 + MFlashKV v3.2` wiring on `Qwen4-35B` and `MiniCPM5-15B`, and lossless exact 3-pass default on `Inkling-2-Mini`
+- `/usr/local/bin/tarkh-setup` & `/usr/local/bin/tarkhos-web-setup`: Guided CLI setup wizard + zero-dependency browser onboarding UI (`http://<pi-ip>:8090`) so beginners can pick models, start `:8080`, scan QR codes, and test chat without SSH
 - `/usr/local/bin/tarkh-boot`, `tarkh-thermal`, `tarkh-status`, `pi5_bw`, `a76_pmu`
-- `/etc/systemd/system/tarkhos.target` & companion units (`tarkhos-tune`, `tarkhos-thermd`, `tarkhos-console`) — active **only** when booting with `systemd.unit=tarkhos.target`
-- `/boot/firmware/cmdline_tarkh.txt` — dedicated kernel cmdline preserving your exact `root=` UUID/PARTUUID
+- `/etc/systemd/system/tarkhos.target` & companion units (`tarkhos-tune`, `tarkhos-thermd`, `tarkhos-console`): active **only** when booting with `systemd.unit=tarkhos.target`
+- `/boot/firmware/cmdline_tarkh.txt`: dedicated kernel cmdline preserving your exact `root=` UUID/PARTUUID
 
 ---
 

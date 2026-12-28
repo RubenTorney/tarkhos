@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# TarkhOS v0.1.0 Safe Anti-Brick Multiboot Installer for Raspberry Pi 5 (16 GB + Active Cooler)
+# TarkhOS v0.2.0 Safe Anti-Brick Multiboot Installer for Raspberry Pi 5 (16 GB + Active Cooler)
+# Powered by Tarkh v2.4.3 (4D-VQ, Native K4V4, Adaptive BinKV-Q4, MFlashKV v3.2 Elastic, LoopFill)
 # Stock Raspberry Pi OS config.txt, cmdline.txt, and kernel_2712.img are NEVER modified!
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 
-echo "=== TarkhOS v0.1.0 Installer (Anti-Brick Hardware tryboot) ==="
+echo "=== TarkhOS v0.2.0 Installer (Anti-Brick Hardware tryboot) ==="
 if ! grep -q "Raspberry Pi 5" /proc/device-tree/model 2>/dev/null; then
   echo "WARNING: This installer targets Raspberry Pi 5 (BCM2712D0). Continuing anyway..."
 fi
@@ -19,11 +20,16 @@ sudo install -m 0755 /tmp/pi5_bw /usr/local/bin/pi5_bw
 sudo install -m 0755 /tmp/a76_pmu /usr/local/bin/a76_pmu
 rm -f /tmp/tarkhos-thermd /tmp/pi5_bw /tmp/a76_pmu
 
-echo "[2/5] Installing TarkhOS console & CLI utilities..."
+echo "[2/5] Installing TarkhOS console, guided setup & browser wizard..."
 python3 -c "import rich" 2>/dev/null || pip3 install --break-system-packages -q rich
+sudo mkdir -p /usr/local/lib/tarkhos
+sudo install -m 0644 "$ROOT/console/tarkhos_qr.py" /usr/local/lib/tarkhos/tarkhos_qr.py
+sudo install -m 0644 "$ROOT/console/tarkhos_console.py" /usr/local/lib/tarkhos/tarkhos_console.py
 sudo install -m 0755 "$ROOT/console/tarkhos_console.py" /usr/local/bin/tarkhos-console
 sudo ln -sf /usr/local/bin/tarkhos-console /usr/local/bin/tarkh-console
 sudo ln -sf /usr/local/bin/tarkhos-console /usr/local/bin/tarkh
+sudo install -m 0755 "$ROOT/setup/tarkh-setup.sh" /usr/local/bin/tarkh-setup
+sudo install -m 0755 "$ROOT/setup/tarkhos_web_setup.py" /usr/local/bin/tarkhos-web-setup
 sudo install -m 0755 "$ROOT/system/tarkhos-tune.sh" /usr/local/sbin/tarkhos-tune.sh
 sudo install -m 0755 "$ROOT/system/tarkh-boot" /usr/local/bin/tarkh-boot
 sudo install -m 0755 "$ROOT/system/tarkh-thermal" /usr/local/bin/tarkh-thermal
@@ -52,6 +58,6 @@ if [ ! -f /boot/firmware/kernel_tarkh.img ]; then
   echo "  1. Build the custom PREEMPT_NONE + NO_HZ_FULL kernel (~18 min): bash kernel/build_kernel.sh"
 fi
 echo "  2. Update Raspberry Pi 5 EEPROM to 2026-05+ (SDRAM fw 4.72): sudo rpi-eeprom-update -a"
-echo "  3. Install Tarkh v2.2 (quanta_core) from https://github.com/RubenTorney/tarkh"
+echo "  3. Install Tarkh v2.4.3 (quanta_core) from https://github.com/RubenTorney/tarkh"
 echo "  4. Boot safely via anti-brick one-shot tryboot: sudo tarkh-boot turbo3000"
 echo "     (Any normal reboot or power cycle automatically returns to your untouched Stock RPi OS!)"
