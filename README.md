@@ -5,8 +5,12 @@
 <p align="center">
   <a href="https://github.com/RubenTorney/tarkh"><img src="https://img.shields.io/badge/Inference_Engine-Tarkh_v2.4.3-111111?style=for-the-badge&logo=github&logoColor=white" alt="Tarkh v2.4.3" /></a>
   <a href="https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-Mobile-v2"><img src="https://img.shields.io/badge/Quants-Qwen4--35B_Tarkh_Mobile_v2-18181B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Qwen4-35B Quants" /></a>
-  <a href="https://github.com/RubenTorney/kurhah-v2"><img src="https://img.shields.io/badge/Multi--GPU-Kurhah_v2-27272A?style=for-the-badge" alt="Kurhah v2" /></a>
+  <a href="https://github.com/RubenTorney/kurhah-v2"><img src="https://img.shields.io/badge/Multi--GPU-Kurhah_v2-27272A?style=for-the-badge&logo=github&logoColor=white" alt="Kurhah v2" /></a>
   <a href="#benchmarks--quality-05k-to-256k"><img src="https://img.shields.io/badge/Qwen4--35B_Pi_5-31.9_tok/s_(34.4_pk)_|_256K_10.5_JSON-2D6A4F?style=for-the-badge" alt="31.9 tok/s" /></a>
+</p>
+
+<p align="center">
+  <a href="https://buymeacoffee.com/rubentorneo" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20TarkhOS-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=111111" alt="Buy Me a Coffee" /></a>
 </p>
 
 *Lire en français : [README.fr.md](./README.fr.md)*
